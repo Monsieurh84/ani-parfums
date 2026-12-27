@@ -471,3 +471,4 @@ dialog{--gris:#55554e;--bg:var(--ivoire)}dialog :focus-visible{outline-color:#00
 }
 .trio .carte5 li:nth-child(3){display:flex}
 @media(min-width:861px){.autres{column-gap:clamp(24px,2.6vw,44px)}}
+@media(min-width:861px) and (min-aspect-ratio:3/2) and (max-aspect-ratio:17/10){.cof .tx{width:36vw}}
